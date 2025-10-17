@@ -1,0 +1,32 @@
+A IA junta a esperteza com o jeito humano de pensar, tipo achar coisas novas,
+entender e usar a lógica. Hoje, a IA é vista como algo que serve para tudo, tipo uma
+"nova luz", porque dá para usar em muitos lugares e áreas da vida.
+A IA mudou muito com o tempo. Em 1956, numa reunião na faculdade de
+Dartmouth, apareceram os primeiros programas que resolviam problemas de
+matemática, e a linguagem LISP, que mexe com símbolos. Nos anos 60, o pessoal
+ficou animado, criando o programa Eliza, que imitava conversas, e achando que a
+IA resolveria tudo. Mas a vida real mostrou que não era bem assim. Nos anos 70,
+focaram em coisas mais práticas, como sistemas que seguiam regras.
+Em 1997, quando o programa Deep Blue ganhou do campeão de xadrez, Garry
+Kasparov, a IA fez história. Entre 2000 e 2010, o pessoal pesquisou formas de usar
+a sorte e o aprendizado das máquinas, em robôs, visão de computador e linguagem,
+lidando com barulho, dúvidas e coisas meio vagas. Em 2010, começou a fase do
+aprendizado profundo e da IA que cria coisas sozinha, com grandes avanços nas
+redes neurais, que fazem textos, figuras e outras coisas sem precisar de ajuda.
+A ligação entre a esperteza artificial, o auto aprendizado das máquinas e o
+aprendizado profundo pode ser vista como escadas, com o auto aprendizado das
+máquinas sendo um pedaço da esperteza artificial, e o aprendizado profundo um
+pedaço do auto aprendizado das máquinas. O aprendizado com supervisão, em
+especial, tem dado certo em questões que precisam de rótulos, como ligar entradas
+e saídas e ver muitos dados, sendo usado em filtros de lixo eletrônico e em preços
+de carros. Mas, não é bom usá-lo onde as soluções já são boas ou onde não há
+dados.
+Já a esperteza artificial que cria coisas é uma das novidades, criando coisas novas
+a partir do que aprendeu em muitos dados. Ela serve para melhorar o jeito de falar
+com os clientes, ver dados sem ordem e fazer tarefas repetidas sozinhas, com
+modelos que usam dicas, o que diminui o tempo para fazer as coisas comparado
+com o jeito antigo.
+Por fim, a esperteza artificial é uma ferramenta forte que está sempre mudando, e é
+importante pensar se ela é certa, nas leis e regras, se todos podem usá-la e
+como ela pode afetar o trabalho das pessoas, principalmente se vai tirar o
+lugar de alguns trabalhos.

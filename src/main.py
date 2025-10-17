@@ -9,9 +9,13 @@ api_key = os.getenv("GEMINI_API_KEY")
 
 client = genai.Client(api_key=api_key)
 
+with open("texto.txt", "r", encoding="utf-8") as f:
+    texto = f.read()
+
 response = client.models.generate_content(
     model="gemini-2.5-flash",
-    contents="Escreva uma fábula curta em LaTeX"
+    contents=f'''
+    Crie uma fábula falando sobre a  importância da IA nos dias atuais em Latex como texto. {texto}'''
 )
 
 latex_text = response.text
